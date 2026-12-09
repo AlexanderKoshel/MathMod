@@ -18,3 +18,5 @@ python lab-04/lab4.py
 
 `--seed` задаёт начальное состояние; `--max-n` — максимальное число реализаций (по умолчанию 1000000).
 Результаты: `results/RESULTS.md`, `summary.json`, `estimates.csv`, `convergence.png`.
+
+- [x] Повторить расчёт и подготовить `12_Lab04_Koshel.docx` с графиками и описанием кода.
